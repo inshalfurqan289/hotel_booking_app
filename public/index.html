@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hotel Booking System</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="top">
+  <div class="brand">Alhamd Hotel</div>
+  <nav>
+    <a href="#rooms">Rooms</a>
+    <a href="#booking">Booking</a>
+  </nav>
+</header>
+<section class="hero"><div><p class="eyebrow">best rate guarantee</p><h1>Luxury hotel rooms designed for comfort</h1><p>Search rooms, check availability, book online and get instant confirmation.</p></div></section>
+<section class="search-card" id="booking"><div class="grid search-grid"><label>Check in<input id="checkIn" type="date"></label><label>Check out<input id="checkOut" type="date"></label><label>Guests<select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select></label><label>Rooms<select id="roomsCount"><option>1</option><option>2</option><option>3</option></select></label><button onclick="loadRooms()">Search</button></div></section>
+<section class="section"><h2>Available rooms</h2><div id="rooms" class="rooms"></div></section>
+<div id="bookingModal" class="modal"><div class="modal-box"><button class="close" onclick="closeModal()">×</button><h2 id="modalTitle">Book Room</h2><form id="bookingForm" class="form"><input type="hidden" id="roomId"><div class="two"><label>Name<input id="customerName" required></label><label>Email<input id="email" type="email" required></label></div><div class="two"><label>Phone<input id="phone" required></label><label>Coupon<input id="coupon" placeholder="WELCOME10"></label></div><div class="two"><label>Adults<input id="adults" type="number" min="1" value="1"></label><label>Children<input id="children" type="number" min="0" value="0"></label></div><div class="payment-box"><b>Demo online payment</b><p>This simulates payment. Real Stripe/JazzCash/Easypaisa can be connected later.</p></div><button class="full" type="submit">Confirm booking</button></form><div id="confirmation" class="confirmation"></div></div></div>
+<footer>built by fastest studio</footer><script src="app.js"></script></body></html>

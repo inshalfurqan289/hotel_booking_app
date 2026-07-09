@@ -1,0 +1,158 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Deluxe Room",
+      "type": "Deluxe",
+      "price": 14000,
+      "guests": 2,
+      "total_rooms": 8,
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1200",
+      "amenities": [
+        "King bed",
+        "Wifi",
+        "Breakfast",
+        "Smart TV"
+      ],
+      "description": "A clean modern room for comfortable business or family stay.",
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Deluxe Twin",
+      "type": "Twin",
+      "price": 14000,
+      "guests": 2,
+      "total_rooms": 6,
+      "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200",
+      "amenities": [
+        "Twin beds",
+        "Wifi",
+        "Breakfast",
+        "AC"
+      ],
+      "description": "Two separate beds with premium comfort and city-view feel.",
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Executive Room",
+      "type": "Executive",
+      "price": 17000,
+      "guests": 3,
+      "total_rooms": 5,
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=1200",
+      "amenities": [
+        "King bed",
+        "Lounge access",
+        "Wifi",
+        "Breakfast"
+      ],
+      "description": "Executive comfort with extra space and refined interior.",
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "Junior Suite",
+      "type": "Suite",
+      "price": 19500,
+      "guests": 3,
+      "total_rooms": 4,
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200",
+      "amenities": [
+        "Sofa",
+        "Mini bar",
+        "Wifi",
+        "Breakfast"
+      ],
+      "description": "Suite-style space with a premium sitting area.",
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "Platinum Suite",
+      "type": "Suite",
+      "price": 28500,
+      "guests": 4,
+      "total_rooms": 2,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200",
+      "amenities": [
+        "Luxury suite",
+        "Lounge",
+        "Bathtub",
+        "Breakfast"
+      ],
+      "description": "Luxury suite for guests who need more comfort and privacy.",
+      "active": true
+    },
+    {
+      "id": 6,
+      "name": "Royal Suite",
+      "type": "Premium Suite",
+      "price": 33500,
+      "guests": 4,
+      "total_rooms": 1,
+      "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=1200",
+      "amenities": [
+        "Premium suite",
+        "Lounge",
+        "Bathtub",
+        "Dining"
+      ],
+      "description": "Top-tier suite with royal space and premium finishing.",
+      "active": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1783607193686,
+      "booking_ref": "HB-URS0YM",
+      "room_id": 2,
+      "customer_name": "aaa",
+      "email": "sophiajames081108@gmail.com",
+      "phone": "031323",
+      "check_in": "2026-07-09",
+      "check_out": "2026-07-10",
+      "adults": 1,
+      "children": 2,
+      "rooms_count": 1,
+      "nights": 1,
+      "coupon_code": "",
+      "discount": 0,
+      "subtotal": 14000,
+      "total": 14000,
+      "payment_status": "paid_demo",
+      "booking_status": "cancelled",
+      "created_at": "2026-07-09T14:26:33.687Z"
+    },
+    {
+      "id": 1783607394012,
+      "booking_ref": "HB-UL2HPR",
+      "room_id": 5,
+      "customer_name": "sss",
+      "email": "sophiajames081108@gmail.com",
+      "phone": "031323",
+      "check_in": "2026-07-09",
+      "check_out": "2026-07-10",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nights": 1,
+      "coupon_code": "",
+      "discount": 0,
+      "subtotal": 28500,
+      "total": 28500,
+      "payment_status": "paid_demo",
+      "booking_status": "cancelled",
+      "created_at": "2026-07-09T14:29:54.012Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": 1,
+      "code": "WELCOME10",
+      "discount_percent": 10,
+      "active": true
+    }
+  ]
+}

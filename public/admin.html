@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin">
+    <aside class="side">
+      <h2>Hotel Admin</h2>
+      <button onclick="show('dashboard')">Dashboard</button>
+      <button onclick="show('bookings')">Bookings</button>
+      <button onclick="show('roomsAdmin')">Rooms</button>
+      <a href="/" class="side-link">Customer site</a>
+    </aside>
+
+    <main class="main">
+      <section id="dashboard">
+        <h1>Reports & earnings</h1>
+        <div class="cards" id="reportCards"></div>
+        <h2>Room performance</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Room</th>
+              <th>Bookings</th>
+              <th>Earnings</th>
+            </tr>
+          </thead>
+          <tbody id="roomReport"></tbody>
+        </table>
+      </section>
+
+      <section id="bookings" class="hidden">
+        <h1>Bookings list</h1>
+        <table>
+          <thead>
+            <tr>
+              <th>Ref</th>
+              <th>Customer</th>
+              <th>Room</th>
+              <th>Dates</th>
+              <th>Total</th>
+              <th>Payment</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="bookingRows"></tbody>
+        </table>
+      </section>
+
+      <section id="roomsAdmin" class="hidden">
+        <h1>Rooms management</h1>
+        <div class="form-panel">
+          <h3>Add / edit room</h3>
+          <form id="roomForm" class="form">
+            <input type="hidden" id="editRoomId">
+            <div class="two">
+              <label>Name<input id="rName" required></label>
+              <label>Type<input id="rType" required></label>
+            </div>
+            <div class="two">
+              <label>Price<input id="rPrice" type="number" required></label>
+              <label>Guests<input id="rGuests" type="number" required></label>
+            </div>
+            <div class="two">
+              <label>Total rooms<input id="rTotal" type="number" required></label>
+              <label>Image URL<input id="rImage" required></label>
+            </div>
+            <label>Amenities<input id="rAmenities" placeholder="Wifi, Breakfast, TV" required></label>
+            <label>Description<textarea id="rDesc" required></textarea></label>
+            <button type="submit">Save room</button>
+            <button type="button" onclick="document.getElementById('roomForm').reset(); document.getElementById('editRoomId').value=''">Clear</button>
+          </form>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Room</th>
+              <th>Price</th>
+              <th>Total</th>
+              <th>Active</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="roomRows"></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
